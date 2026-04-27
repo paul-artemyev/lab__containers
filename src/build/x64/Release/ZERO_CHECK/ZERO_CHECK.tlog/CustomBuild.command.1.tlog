@@ -1,0 +1,10 @@
+^C:\REPOSITORIES\LAB_CONTAINERS\SRC\BUILD\CMAKEFILES\11E4CC4DBD2CF1C89370DA9013531AF2\GENERATE.STAMP.RULE
+setlocal
+"C:\Program Files\CMake\bin\cmake.exe" -SC:/Repositories/lab_containers/src -BC:/Repositories/lab_containers/src/build --check-stamp-list CMakeFiles/generate.stamp.list --vs-solution-file C:/Repositories/lab_containers/src/build/ContainerBenchmark.slnx
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd

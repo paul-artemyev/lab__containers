@@ -1,0 +1,9 @@
+C:\Repositories\lab_containers\src\main.cpp;C:\Repositories\lab_containers\src\build\benchmark.dir\Release\main.obj
+C:\Repositories\lab_containers\src\measurements\measure_00_push_back.cpp;C:\Repositories\lab_containers\src\build\benchmark.dir\Release\measure_00_push_back.obj
+C:\Repositories\lab_containers\src\measurements\measure_01_insert.cpp;C:\Repositories\lab_containers\src\build\benchmark.dir\Release\measure_01_insert.obj
+C:\Repositories\lab_containers\src\measurements\measure_02_erase.cpp;C:\Repositories\lab_containers\src\build\benchmark.dir\Release\measure_02_erase.obj
+C:\Repositories\lab_containers\src\measurements\measure_03_push_front.cpp;C:\Repositories\lab_containers\src\build\benchmark.dir\Release\measure_03_push_front.obj
+C:\Repositories\lab_containers\src\measurements\measure_04_pop_front.cpp;C:\Repositories\lab_containers\src\build\benchmark.dir\Release\measure_04_pop_front.obj
+C:\Repositories\lab_containers\src\measurements\measure_05_tree_insert.cpp;C:\Repositories\lab_containers\src\build\benchmark.dir\Release\measure_05_tree_insert.obj
+C:\Repositories\lab_containers\src\measurements\measure_06_traversal.cpp;C:\Repositories\lab_containers\src\build\benchmark.dir\Release\measure_06_traversal.obj
+C:\Repositories\lab_containers\src\measurements\measure_07_random_access.cpp;C:\Repositories\lab_containers\src\build\benchmark.dir\Release\measure_07_random_access.obj
