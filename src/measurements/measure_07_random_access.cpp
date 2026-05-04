@@ -14,7 +14,7 @@ void measure_random_access(const std::string& filename) {
     std::mt19937 rng{42};
     const int repeats = 100;
 
-    for (size_t bytes = 1024; bytes <= 64*1024*1024; bytes *= 2) {
+    for (size_t bytes = 1024; bytes <= 64*1024*1024; bytes = bytes * 1414 / 1000) {
         size_t N = bytes / sizeof(int);
         if (N < 100) N = 100;
 

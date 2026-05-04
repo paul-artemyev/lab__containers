@@ -1,7 +1,7 @@
 {
 	"InstallScripts" : 
 	[
-		"C:/Repositories/lab_containers/src/build/cmake_install.cmake"
+		"C:/Repositories/lab__containers/src/build/cmake_install.cmake"
 	],
 	"Parallel" : false
 }

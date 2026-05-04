@@ -1,40 +1,40 @@
 ﻿<?xml version="1.0" encoding="utf-8"?>
 <Project ToolsVersion="18.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
   <ItemGroup>
-    <ClCompile Include="C:\Repositories\lab_containers\src\main.cpp">
+    <ClCompile Include="C:\Repositories\lab__containers\src\main.cpp">
       <Filter>Source Files</Filter>
     </ClCompile>
-    <ClCompile Include="C:\Repositories\lab_containers\src\measurements\measure_00_push_back.cpp">
+    <ClCompile Include="C:\Repositories\lab__containers\src\measurements\measure_00_push_back.cpp">
       <Filter>Source Files</Filter>
     </ClCompile>
-    <ClCompile Include="C:\Repositories\lab_containers\src\measurements\measure_01_insert.cpp">
+    <ClCompile Include="C:\Repositories\lab__containers\src\measurements\measure_01_insert.cpp">
       <Filter>Source Files</Filter>
     </ClCompile>
-    <ClCompile Include="C:\Repositories\lab_containers\src\measurements\measure_02_erase.cpp">
+    <ClCompile Include="C:\Repositories\lab__containers\src\measurements\measure_02_erase.cpp">
       <Filter>Source Files</Filter>
     </ClCompile>
-    <ClCompile Include="C:\Repositories\lab_containers\src\measurements\measure_03_push_front.cpp">
+    <ClCompile Include="C:\Repositories\lab__containers\src\measurements\measure_03_push_front.cpp">
       <Filter>Source Files</Filter>
     </ClCompile>
-    <ClCompile Include="C:\Repositories\lab_containers\src\measurements\measure_04_pop_front.cpp">
+    <ClCompile Include="C:\Repositories\lab__containers\src\measurements\measure_04_pop_front.cpp">
       <Filter>Source Files</Filter>
     </ClCompile>
-    <ClCompile Include="C:\Repositories\lab_containers\src\measurements\measure_05_tree_insert.cpp">
+    <ClCompile Include="C:\Repositories\lab__containers\src\measurements\measure_05_tree_insert.cpp">
       <Filter>Source Files</Filter>
     </ClCompile>
-    <ClCompile Include="C:\Repositories\lab_containers\src\measurements\measure_06_traversal.cpp">
+    <ClCompile Include="C:\Repositories\lab__containers\src\measurements\measure_06_traversal.cpp">
       <Filter>Source Files</Filter>
     </ClCompile>
-    <ClCompile Include="C:\Repositories\lab_containers\src\measurements\measure_07_random_access.cpp">
+    <ClCompile Include="C:\Repositories\lab__containers\src\measurements\measure_07_random_access.cpp">
       <Filter>Source Files</Filter>
     </ClCompile>
   </ItemGroup>
   <ItemGroup>
-    <CustomBuild Include="C:\Repositories\lab_containers\src\CMakeLists.txt" />
+    <CustomBuild Include="C:\Repositories\lab__containers\src\CMakeLists.txt" />
   </ItemGroup>
   <ItemGroup>
     <Filter Include="Source Files">
-      <UniqueIdentifier>{3F7991D6-6BFC-3BB5-AA48-41AB0EE5438A}</UniqueIdentifier>
+      <UniqueIdentifier>{EE73FE72-E7A9-3B58-82E8-89B3AD33E610}</UniqueIdentifier>
     </Filter>
   </ItemGroup>
 </Project>

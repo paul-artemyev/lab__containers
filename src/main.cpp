@@ -31,7 +31,7 @@ void create_data_dir() {
 int main() {
     create_data_dir();
 
-    std::cout << "[0/8] \n";
+    /*std::cout << "[0/8] \n";
     measure_push_back_capacity("data/push_back_std_vector.csv", 1000);
 
     std::cout << "[1/8] \n";
@@ -51,7 +51,7 @@ int main() {
 
     std::cout << "[6/8] \n";
     measure_traversal("data/traversal.csv");
-
+    */
     std::cout << "[7/8] \n";
     measure_random_access("data/random_access.csv");
 
